@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "module": "C1",
+  "app": "AstroExplorer",
+  "types": [
+    "Rochoso",
+    "Gasoso",
+    "Gelo"
+  ],
+  "planets": [
+    {
+      "id": "mercurio",
+      "order": 1,
+      "name": "Mercúrio",
+      "type": "Rochoso",
+      "distanceMkm": 57.9,
+      "diameterKm": 4879,
+      "yearDays": 88,
+      "orbitSeconds": 6,
+      "description": "Planeta rochoso mais próximo do Sol.",
+      "image": "assets/planetas/mercurio.png"
+    },
+    {
+      "id": "venus",
+      "order": 2,
+      "name": "Vênus",
+      "type": "Rochoso",
+      "distanceMkm": 108.2,
+      "diameterKm": 12104,
+      "yearDays": 225,
+      "orbitSeconds": 8,
+      "description": "Planeta rochoso com atmosfera densa.",
+      "image": "assets/planetas/venus.png"
+    },
+    {
+      "id": "terra",
+      "order": 3,
+      "name": "Terra",
+      "type": "Rochoso",
+      "distanceMkm": 149.6,
+      "diameterKm": 12742,
+      "yearDays": 365,
+      "orbitSeconds": 10,
+      "description": "Planeta com oceanos de água líquida.",
+      "image": "assets/planetas/terra.png"
+    },
+    {
+      "id": "marte",
+      "order": 4,
+      "name": "Marte",
+      "type": "Rochoso",
+      "distanceMkm": 227.9,
+      "diameterKm": 6779,
+      "yearDays": 687,
+      "orbitSeconds": 12,
+      "description": "Planeta rochoso de aparência avermelhada.",
+      "image": "assets/planetas/marte.png"
+    },
+    {
+      "id": "jupiter",
+      "order": 5,
+      "name": "Júpiter",
+      "type": "Gasoso",
+      "distanceMkm": 778.6,
+      "diameterKm": 139820,
+      "yearDays": 4333,
+      "orbitSeconds": 16,
+      "description": "Maior planeta do Sistema Solar.",
+      "image": "assets/planetas/jupiter.png"
+    },
+    {
+      "id": "saturno",
+      "order": 6,
+      "name": "Saturno",
+      "type": "Gasoso",
+      "distanceMkm": 1433.5,
+      "diameterKm": 116460,
+      "yearDays": 10759,
+      "orbitSeconds": 20,
+      "description": "Gigante gasoso conhecido por seus anéis.",
+      "image": "assets/planetas/saturno.png"
+    },
+    {
+      "id": "urano",
+      "order": 7,
+      "name": "Urano",
+      "type": "Gelo",
+      "distanceMkm": 2872.5,
+      "diameterKm": 50724,
+      "yearDays": 30687,
+      "orbitSeconds": 24,
+      "description": "Gigante de gelo com eixo muito inclinado.",
+      "image": "assets/planetas/urano.png"
+    },
+    {
+      "id": "netuno",
+      "order": 8,
+      "name": "Netuno",
+      "type": "Gelo",
+      "distanceMkm": 4495.1,
+      "diameterKm": 49244,
+      "yearDays": 60190,
+      "orbitSeconds": 28,
+      "description": "Gigante de gelo mais distante do Sol.",
+      "image": "assets/planetas/netuno.png"
+    }
+  ]
+}
