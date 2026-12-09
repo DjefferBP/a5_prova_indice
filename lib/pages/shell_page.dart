@@ -5,11 +5,10 @@ import 'package:c1_djeffer/pages/solar_page.dart';
 import 'package:c1_djeffer/theme/app_colors.dart';
 import 'package:c1_djeffer/widgets/app_background.dart';
 import 'package:c1_djeffer/widgets/nav_item.dart';
-import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ShellPage extends StatefulWidget {
-  const new({super.key});
+  const ShellPage({super.key});
 
   @override
   State<ShellPage> createState() => _ShellPageState();
@@ -22,24 +21,23 @@ class _ShellPageState extends State<ShellPage>
     duration: const Duration(milliseconds: 300),
     value: 1,
   );
-
   AppState? _state;
-  int _showTab = 0;
+  int _shownTab = 0;
 
   @override
   void didChangeDependencies() {
+    super.didChangeDependencies();
     final s = AppScope.of(context);
     if (_state != s) {
       _state?.removeListener(_onState);
       _state = s..addListener(_onState);
-      _showTab = s.tab;
+      _shownTab = s.tab;
     }
-    super.didChangeDependencies();
   }
 
   void _onState() {
-    if (_state!.tab != _showTab) {
-      _showTab = _state!.tab;
+    if (_state!.tab != _shownTab) {
+      _shownTab = _state!.tab;
       _fade.forward(from: 0);
     }
   }
