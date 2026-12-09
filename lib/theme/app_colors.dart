@@ -14,7 +14,8 @@ class AppColors {
   Color get onPrimary => dark ? const Color(0xFF0A1433) : Colors.white;
   Color get accent => dark ? const Color(0xFFFACC15) : const Color(0xFFB45309);
   Color get card => dark ? const Color(0xCC12224F) : Colors.white;
-  Color get border => dark ? const Color(0xFF2B4C8F) : const Color(0xFFC9F7D2);
+  Color get border =>
+      dark ? const Color(0xFF2B4C8F) : const Color.fromARGB(255, 84, 129, 228);
   Color get nav => dark ? const Color(0xFF0A1430) : Colors.white;
   Color get navActive =>
       dark ? const Color(0xFF15345A) : const Color(0xFFD7E8EE);
