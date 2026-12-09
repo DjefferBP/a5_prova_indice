@@ -70,13 +70,13 @@ class DetailsBody extends StatelessWidget {
                 StatRow(
                   icon: Icons.straighten,
                   label: 'Diâmetro',
-                  value: '${formatInt(planet.diameterKm)} km',
+                  value: '${planet.diameterKm} km',
                 ),
                 const SizedBox(height: 10),
                 StatRow(
                   icon: Icons.schedule,
                   label: 'Duração do ano',
-                  value: '${formatInt(planet.yearDays)} dias terrestres',
+                  value: '${planet.yearDays} dias terrestres',
                 ),
               ],
             ),
