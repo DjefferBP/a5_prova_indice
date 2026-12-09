@@ -38,7 +38,7 @@ class Planet {
     );
   }
 
-  String get thumb => 'assets/planets/miniaturas/${id}_256.png';
+  String get thumb => 'assets/planetas/miniaturas/${id}_256.png';
 }
 
 String formatInt(int n) {

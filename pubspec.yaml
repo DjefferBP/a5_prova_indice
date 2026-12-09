@@ -64,6 +64,7 @@ flutter:
   assets:
     - assets/fundos/
     - assets/icones/
+    - assets/planetas/miniaturas/
     - assets/logo/
     - assets/planetas/
     - data/planets.json
