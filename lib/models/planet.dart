@@ -23,18 +23,20 @@ class Planet {
     required this.image,
   });
 
-  factory Planet.fromJson(Map<String, dynamic> j) => Planet(
-    id: j['id'] as String,
-    order: j['order'] as int,
-    name: j['name'] as String,
-    type: j['type'] as String,
-    diameterKm: j['diameterKm'] as int,
-    distanceMkm: j['distanceMkm'] as double,
-    yearDays: j['yearsDays'] as int,
-    orbitSeconds: j['orbitSeconds'] as int,
-    description: j['description'] as String,
-    image: j['image'] as String,
-  );
+  factory Planet.fromJson(Map<String, dynamic> j) {
+    return Planet(
+      id: j['id'] as String,
+      order: j['order'] as int,
+      name: j['name'] as String,
+      type: j['type'] as String,
+      diameterKm: j['diameterKm'] as int,
+      distanceMkm: j['distanceMkm'] as double,
+      yearDays: j['yearDays'] as int,
+      orbitSeconds: j['orbitSeconds'] as int,
+      description: j['description'] as String,
+      image: j['image'] as String,
+    );
+  }
 
   String get thumb => 'assets/planets/miniaturas/${id}_256.png';
 }

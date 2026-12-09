@@ -43,7 +43,7 @@ class AppState extends ChangeNotifier {
 
   bool isFavorite(String id) => favorites.contains(id);
 
-  void toogleFavorite(String id) {
+  void toggleFavorite(String id) {
     if (!favorites.remove(id)) favorites.add(id);
     notifyListeners();
   }
@@ -53,6 +53,8 @@ class AppState extends ChangeNotifier {
     favorites.insert(newIndex, id);
     notifyListeners();
   }
+
+  void removeFavorite(String id) {}
 }
 
 class AppScope extends InheritedNotifier<AppState> {
